@@ -1,0 +1,6 @@
+<app-rating-widget
+(ratingChanged)="updateRating($event)"
+[currentRating]="currentRating"
+></app-rating-widget>
+
+<p [(ngModel)]="currentRating"></p>

@@ -1,0 +1,9 @@
+<p *ngIf="loading == 'fetched' ">{{userResponse.firstName}}</p>
+<p *ngIf="loading == 'Loading...' ">{{ loading }}</p>
+<p *ngIf="loading == 'fetched' ">{{userResponse.lastName}}</p>
+<p *ngIf="loading == 'Loading...' ">{{ loading }}</p>
+<p *ngIf="loading == 'fetched' ">{{userResponse.email}}</p>
+<p *ngIf="loading == 'Loading...' ">{{ loading }}</p>
+
+<button (click)="cardDismissedAction()">{{ cardDismissedButton }}</button>
+<input [(ngModel)]="note">

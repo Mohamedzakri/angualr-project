@@ -1,0 +1,9 @@
+<!-- user-dashboard.component.html -->
+<div class="dashboard">
+  <app-user-card 
+    *ngFor="let user of users"
+    [userData]="user"
+    (userIdEvent)="handleEdit($event)"
+    (userDeletedEvent)="handleDelete($event)">
+  </app-user-card>
+</div
